@@ -1,11 +1,21 @@
 /* Estilos propios de nuam. Van en un archivo aparte (no en <style>) para que la
    Content-Security-Policy pueda bloquear todo estilo y script en línea. */
-:root { --nuam: #1f4e79; }
+:root {
+  --nuam: #FF4200;          /* naranjo institucional: barra superior */
+  --nuam-accion: #D63800;   /* botones: naranjo un poco más oscuro para contraste AA */
+  --nuam-hover: #B33000;
+  --nuam-fondo: #FFFBF9;    /* blanco cálido de las piezas de nuam */
+  --nuam-tinta: #2B1F1A;
+}
+body.bg-light { background: var(--nuam-fondo) !important; color: var(--nuam-tinta); }
 .navbar-nuam { background: var(--nuam); }
-.btn-nuam { background: var(--nuam); color: #fff; }
-.btn-nuam:hover { background: #163a5a; color: #fff; }
-.tabla-grilla th { background: #eaf1f8; font-weight: 600; font-size: .85rem; }
+.navbar-nuam .navbar-brand { font-weight: 700; }
+.navbar-nuam .navbar-text { color: #fff !important; }
+.btn-nuam { background: var(--nuam-accion); border-color: var(--nuam-accion); color: #fff; }
+.btn-nuam:hover, .btn-nuam:focus { background: var(--nuam-hover); border-color: var(--nuam-hover); color: #fff; }
+.tabla-grilla th { background: #FBEBE3; font-weight: 600; font-size: .85rem; }
 .tabla-grilla td { font-size: .85rem; }
 .num { text-align: right; font-variant-numeric: tabular-nums; }
 .login-contenedor { margin-top: 12vh; }
-.marca-nuam { color: var(--nuam); }
+.marca-nuam { color: var(--nuam-accion); }
+a { color: var(--nuam-accion); }
